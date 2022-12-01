@@ -1,6 +1,6 @@
 [Home](Home)
 
-[Contact](Contact) 
+1. [Contact](Contact) 
 
 
 ### Footer
